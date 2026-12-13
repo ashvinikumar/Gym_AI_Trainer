@@ -75,7 +75,7 @@ Deploy the frontend as a static site on Vercel, Netlify, or Cloudflare Pages:
 
 Deploy the `server/` directory as a Node web service on Render, Railway, Fly.io, or another Node host:
 
-- Build: `npm install && npm run build && npm run db:generate`
+- Build: `npm install && npm run build`
 - Start: `npm start`
 - Add `DATABASE_URL`, `OPEN_ROUTER_KEY`, `OPENROUTER_MODEL` (optional), `CLIENT_URL`, and `PORT` in that service's environment.
 - Run `npm run db:generate` and apply the Prisma schema to the database before sending production traffic.
